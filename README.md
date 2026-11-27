@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm VeeraBabu Jakkula 👋</h1>
+<h1 align="center">Hi, I'm VeeraBabu Jakkula</h1>
 
 <p align="center">
   <b>Open-source contributor · Systems &amp; scientific Python · Builder of <a href="https://wilsy.in">wilsy.in</a></b><br/>
@@ -13,13 +13,13 @@
 
 ---
 
-### 🔭 About me
+### About me
 
 - I fix real bugs in large open-source codebases: query engines, compilers, simulators, RTOS drivers and scientific libraries.
 - I like the full loop: reproduce the issue, find the root cause, write the regression test, and work through review until it merges.
 - I build and run **[WILSY](https://wilsy.in)**, a free jobs and careers site for students and freshers in India.
 
-### 🏆 Merged open-source contributions
+### Merged open-source contributions
 
 | Project | What I fixed |
 | --- | --- |
@@ -37,7 +37,7 @@
 
 **In review:** PyTorch, TiDB, CPython, Flutter, VS Code, Zephyr, Apache TVM, SymPy, OpenCV and more.
 
-### 🚀 Projects
+### Projects
 
 | Project | Description |
 | --- | --- |
@@ -45,7 +45,7 @@
 | **[fresher-jobs-2027](https://github.com/JakkulaVeerababu/fresher-jobs-2027)** | Top 100 companies hiring fresher software engineers in India: portals, salary ranges and how to apply |
 | **[politescrape](https://github.com/JakkulaVeerababu/politescrape)** | Polite, robots.txt-aware web scraping for Python that turns any page into JSON, tables and Markdown |
 
-### 🛠️ Tech I work with
+### Tech I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -64,6 +64,6 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 📫 Reach me
+### Reach me
 
 Open to **software engineering roles and internships** (graduating 2027). The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/jakkula-veerababu-b56660301).
